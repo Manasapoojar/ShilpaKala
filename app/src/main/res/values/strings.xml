@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shilpa-Kala</string>
+    <string name="heritage_label">HANDMADE IN KARNATAKA</string>
+    <string name="tagline">Digital Portfolio Assistant for Artisans</string>
+    <string name="camera_permission_required">Camera permission is required to capture product photos</string>
+    <string name="capture_photo">📷  Capture Photo</string>
+    <string name="retake">Retake</string>
+    <string name="next">Next →</string>
+
+    <!-- Details Fragment -->
+    <string name="details_title">Product Details</string>
+    <string name="details_subtitle">Fill in the details for your professional branding</string>
+    <string name="artisan_name_label">Artisan / Shop Name</string>
+    <string name="artisan_name_hint">e.g. Raju Chitragara</string>
+    <string name="product_title_label">Product Title</string>
+    <string name="product_title_hint">e.g. Traditional Painting</string>
+    <string name="category_label">Category of Work</string>
+    <string name="category_painting">Painting</string>
+    <string name="category_craft_works">Craft Works</string>
+    <string name="category_gombe_maker">Gombe Maker</string>
+    <string name="price_label">Price (₹)</string>
+    <string name="price_hint">850</string>
+    <string name="btn_generate_branding">Generate Branding</string>
+    <string name="content_desc_product_image">Product Image</string>
+</resources>

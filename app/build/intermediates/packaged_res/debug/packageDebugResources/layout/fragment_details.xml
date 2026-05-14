@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF9F6"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/details_title"
+            android:textSize="26sp"
+            android:fontFamily="serif"
+            android:textStyle="bold"
+            android:textColor="#2D6A4F"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/details_subtitle"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Photo Card Appearance -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            android:layout_marginBottom="24dp">
+            <ImageView
+                android:id="@+id/ivPhotoThumb"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_launcher_background"
+                android:background="#E8F0EA"
+                android:contentDescription="@string/content_desc_product_image"/>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Artisan Name -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/artisan_name_label"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#2D6A4F"
+            android:layout_marginBottom="8dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:boxCornerRadiusBottomEnd="12dp"
+            app:boxCornerRadiusBottomStart="12dp"
+            app:boxCornerRadiusTopEnd="12dp"
+            app:boxCornerRadiusTopStart="12dp"
+            app:boxStrokeColor="#E07B29"
+            app:hintEnabled="false"
+            app:boxBackgroundColor="#FFFFFF">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etArtisanName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/artisan_name_hint"
+                android:inputType="textPersonName"
+                android:padding="16dp"
+                android:textColor="@color/olive_green"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Product Name -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/product_title_label"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#2D6A4F"
+            android:layout_marginBottom="8dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:boxCornerRadiusBottomEnd="12dp"
+            app:boxCornerRadiusBottomStart="12dp"
+            app:boxCornerRadiusTopEnd="12dp"
+            app:boxCornerRadiusTopStart="12dp"
+            app:boxStrokeColor="#E07B29"
+            app:hintEnabled="false"
+            app:boxBackgroundColor="#FFFFFF">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etProductName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/product_title_hint"
+                android:inputType="textCapWords"
+                android:padding="16dp"
+                android:textColor="@color/olive_green"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Work Category -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/category_label"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#2D6A4F"
+            android:layout_marginBottom="12dp"/>
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/cgCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:singleSelection="true"
+            app:chipSpacingHorizontal="8dp">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipPainting"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/category_painting"
+                android:textColor="@color/chip_text_selector"
+                app:chipBackgroundColor="@color/chip_selector_aesthetic"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipCraftWorks"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/category_craft_works"
+                android:textColor="@color/chip_text_selector"
+                app:chipBackgroundColor="@color/chip_selector_aesthetic"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipGombeMaker"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/category_gombe_maker"
+                android:textColor="@color/chip_text_selector"
+                app:chipBackgroundColor="@color/chip_selector_aesthetic"/>
+
+        </com.google.android.material.chip.ChipGroup>
+
+        <!-- Price -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/price_label"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#2D6A4F"
+            android:layout_marginBottom="8dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            app:prefixText="₹ "
+            app:prefixTextColor="#2D6A4F"
+            app:boxCornerRadiusBottomEnd="12dp"
+            app:boxCornerRadiusBottomStart="12dp"
+            app:boxCornerRadiusTopEnd="12dp"
+            app:boxCornerRadiusTopStart="12dp"
+            app:boxStrokeColor="#E07B29"
+            app:boxBackgroundColor="#FFFFFF">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etPrice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/price_hint"
+                android:inputType="number"
+                android:padding="16dp"
+                android:textColor="@color/olive_green"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Generate Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGeneratePhoto"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="@string/btn_generate_branding"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:letterSpacing="0.05"
+            app:cornerRadius="12dp"
+            app:backgroundTint="#E07B29"
+            app:elevation="4dp"/>
+
+    </LinearLayout>
+</ScrollView>

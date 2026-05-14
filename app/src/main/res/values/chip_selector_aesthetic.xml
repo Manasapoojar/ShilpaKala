@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The color selector has been moved to res/color/chip_selector_aesthetic.xml to fix build errors. -->
+</resources>

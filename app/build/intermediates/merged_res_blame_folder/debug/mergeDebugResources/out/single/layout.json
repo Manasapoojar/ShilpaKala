@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-mergeDebugResources-62:/layout/fragment_login.xml",
+        "source": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-main-65:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-mergeDebugResources-62:/layout/activity_main.xml",
+        "source": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-main-65:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-mergeDebugResources-62:/layout/item_feature_card3.xml",
+        "source": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-main-65:/layout/item_feature_card3.xml"
+    },
+    {
+        "merged": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-mergeDebugResources-62:/layout/fragment_register.xml",
+        "source": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-main-65:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-mergeDebugResources-62:/layout/fragment_camera.xml",
+        "source": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-main-65:/layout/fragment_camera.xml"
+    },
+    {
+        "merged": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-mergeDebugResources-62:/layout/fragment_preview.xml",
+        "source": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-main-65:/layout/fragment_preview.xml"
+    },
+    {
+        "merged": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-mergeDebugResources-62:/layout/fragment_details.xml",
+        "source": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-main-65:/layout/fragment_details.xml"
+    },
+    {
+        "merged": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-mergeDebugResources-62:/layout/fragment_home.xml",
+        "source": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-main-65:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-mergeDebugResources-62:/layout/item_feature_card4.xml",
+        "source": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-main-65:/layout/item_feature_card4.xml"
+    },
+    {
+        "merged": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-mergeDebugResources-62:/layout/item_feature_card.xml",
+        "source": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-main-65:/layout/item_feature_card.xml"
+    },
+    {
+        "merged": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-mergeDebugResources-62:/layout/item_feature_card2.xml",
+        "source": "/Users/manasapoojar/.gradle/daemon/8.9/com.shilpakala.app-main-65:/layout/item_feature_card2.xml"
+    },
+    {
+        "merged": "com.shilpakala.app-mergeDebugResources-62:/layout/fragment_home.xml",
+        "source": "com.shilpakala.app-main-65:/layout/fragment_home.xml"
+    }
+]

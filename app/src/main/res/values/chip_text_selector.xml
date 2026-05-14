@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- This file is intentionally empty. The selector has been moved to res/color/chip_text_selector.xml to fix the build error. -->
+</resources>
